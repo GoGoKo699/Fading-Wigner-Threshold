@@ -1,0 +1,14 @@
+[
+  {
+    "authors": "Christian Weedbrook, Stefano Pirandola, Raúl García-Patrón, Nicolas J. Cerf, Timothy C. Ralph, Jeffrey H. Shapiro and Seth Lloyd",
+    "title": "Gaussian Quantum Information",
+    "url": "https://arxiv.org/pdf/1110.3234v1",
+    "contribution": "Sections II.A and II.B introduce phase space, coherent states and Gaussian transformations. Use coherent amplitude coordinates here, with vacuum Wigner function (2/π) exp(−2|β|²)."
+  },
+  {
+    "authors": "Giuseppe Catalano, Marco Fanizza, Francesco Anna Mele, Giacomo De Palma and Vittorio Giovannetti",
+    "title": "Convex combinations of bosonic pure-loss channels",
+    "url": "https://arxiv.org/abs/2604.26874",
+    "contribution": "The fading model, Gaussianity and communication properties motivate the same average of vacuum attenuators. Here the question concerns the sign of each averaged displaced parity under an input energy constraint. An input reconstruction problem would instead ask about the sign before the loss."
+  }
+]
